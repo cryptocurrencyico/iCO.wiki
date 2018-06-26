@@ -1,4 +1,4 @@
-The Wild West Crypto Present Continues
+# The Wild West Crypto Present Continues
 
 
 There is no such thing as a doubt that Bitcoin has captured the lion's share of the crypto foreign money (CC) market, and that's mostly because of its FAME. This phenomenon is very like what is going on in national politics worldwide, the place a candidate captures nearly all of the votes based mostly on FAME, reasonably than any confirmed talents or qualifications to control a nation. Bitcoin is the pioneer in this market area and continues to garner virtually all the market headlines. This FAME doesn't imply that it's right for the job, and it's pretty well-known that Bitcoin has limitations and issues that must be resolved, nevertheless, there may be disagreement within the Bitcoin world on how most celebrated to address the problems. As the problems fester, there may be an ongoing alternative for builders to provoke new cash that tackles specific conditions, and thus distinguish themselves from the roughly 1300 different money in this market area. Let's take a look at two Bitcoin rivals and discover how they differ from Bitcoin, and from one another:
